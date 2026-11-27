@@ -1,0 +1,21 @@
+{
+  "name": "s40-construction-functions",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "engines": {
+    "node": "22"
+  },
+  "scripts": {
+    "test": "node --test test/emailTemplates.test.js test/frontendPersistence.test.js test/processor.unit.test.js",
+    "test:emulator": "node --test test/emulator.integration.js",
+    "test:emulator-smoke": "node test/emulator.smoke.js",
+    "serve": "firebase emulators:start --only functions,database",
+    "deploy": "firebase deploy --only functions"
+  },
+  "dependencies": {
+    "firebase-admin": "^13.4.0",
+    "firebase-functions": "^6.4.0",
+    "resend": "^6.0.0"
+  }
+}
