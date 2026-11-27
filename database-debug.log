@@ -1,0 +1,10 @@
+14:23:44.277 [NamespaceSystem-akka.actor.default-dispatcher-4] INFO akka.event.slf4j.Slf4jLogger - Slf4jLogger started
+14:23:44.534 [main] INFO com.firebase.server.forge.App$ - Listening at 127.0.0.1:9000
+14:23:50.220 [NamespaceSystem-akka.actor.default-dispatcher-4] INFO com.firebase.core.namespace.NamespaceActor - fake-server successfully activated FBKV (SurveyIdle(0)) wait: 191ms, init: 0ms
+14:23:50.314 [NamespaceSystem-blocking-namespace-operation-dispatcher-6] INFO com.firebase.core.namespace.StateManager - Namespace fake-server status Active to Active
+14:24:10.981 [FirebaseWorkerPool-1-3] WARN com.firebase.core.persistence.backend.dummy.EmulatorMetadataPersistence - Multiple projectIds are not recommended in single project mode. Requested 
+namespace markkeneth-b741d-default-rtdb, but the emulator is configured for fake-server. To 
+opt-out of single project mode add/set the singleProjectMode: false property in 
+the firebase.json emulators config. 
+14:24:10.989 [NamespaceSystem-akka.actor.default-dispatcher-4] INFO com.firebase.core.namespace.NamespaceActor - markkeneth-b741d-default-rtdb successfully activated FBKV (SurveyIdle(0)) wait: 3ms, init: 0ms
+14:24:11.342 [NamespaceSystem-blocking-namespace-operation-dispatcher-7] INFO com.firebase.core.stats.EventAuditLog - {"eventId":"MCRfeA4ZsxVf+HWt//ELYqrLQm8=","namespace":"markkeneth-b741d-default-rtdb","projectNumber":"123456789","eventType":"google.firebase.database.ref.v1.created","flowName":"projects/markkeneth-b741d/topics/us-central1-processNewInquiry-0","resource":"projects/_/instances/markkeneth-b741d-default-rtdb/refs/messages/functionsSmokeABC123","evaluationTimestamp":"2026-07-25T06:24:11.277Z","stage":"TRIGGERED"}
